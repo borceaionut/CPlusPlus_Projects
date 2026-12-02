@@ -1,4 +1,4 @@
-# Proiecte în C++
+# Romb în C++
 
 O colecție de exerciții de programare în C++, realizate în timpul studiilor la UDJG. Primul proiect desenează un romb în terminal folosind doar spații, asteriscuri și bucle `for`.
 
