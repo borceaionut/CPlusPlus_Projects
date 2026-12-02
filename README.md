@@ -1,23 +1,54 @@
-# 💎 C++ Console Patterns & Algorithms
+# 🚀 C++ Projects
 
-This folder contains academic and personal projects developed in C++, focusing on algorithms, logic structures, and console applications.
+![C++](https://shields.io)
+![GCC](https://shields.io)
+![Status](https://shields.io)
 
-## 📁 Projects Included
+A collection of C++ console applications, algorithms, data structures, and object-oriented programming exercises built during my Computer Science & Engineering studies.
 
-### 1. Geometric Pattern Generator (Romb.cpp)
-* **Description:** A console application that dynamically renders a symmetrical diamond (romb) shape using nested `for` loops.
-* **Key Concepts:** Control flow, nested loops, space management in console output, and colored text output using terminal manipulators.
+---
 
-## 🚀 How to Run the Code Local
+## 📂 Current Contents
 
-1. Navigate to this directory in your terminal:
-   ```bash
-   cd CPlusPlus_Console
-   ```
-2. Compile the source file using a C++ compiler (like `g++`):
-   ```bash
-   g++ Romb.cpp -o Romb
-   ```
-3. Execute the generated file:
-   * **Windows:** `Romb.exe`
-   * **Linux/macOS:** `./Romb`
+| File / Folder | Category | Description |
+| :--- | :--- | :--- |
+| **`Romb.cpp`** | Console / Logic | Geometric pattern generator using nested loops and console formatting |
+
+> *More modules covering **Data Structures**, **Sorting/Searching Algorithms**, and **GoF Design Patterns** are actively being added.*
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+- **Language:** C++ (C++17 / C++20)
+- **Compiler:** GCC (MinGW-w64)
+- **Editors / IDEs:** Visual Studio Code, Visual Studio
+
+---
+
+## ⚙️ How to Compile & Run
+
+To compile and run any `.cpp` file locally using `g++`:
+
+```bash
+# Compile the source file
+g++ Romb.cpp -o Romb
+
+# Run the executable (Windows)
+Romb.exe
+
+# Run the executable (Linux / macOS)
+./Romb
+```
+
+---
+
+## 🎯 Key Focus Areas
+
+- **Memory Management:** Pointers, references, dynamic allocation, and RAII principles
+- **OOP & Architecture:** Classes, inheritance, polymorphism, and clean separation of concerns
+- **Problem Solving:** Algorithmic thinking, recursion, and time/space complexity optimization
+
+---
+
+*Maintained by [Ionuț Borcea](https://github.com) — Computer Science & Engineering Student at UDJG.*
