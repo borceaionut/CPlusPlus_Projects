@@ -1,45 +1,52 @@
-# Romb în C++
+# Romb din steluțe ♦️
 
-O colecție de exerciții de programare în C++, realizate în timpul studiilor la UDJG. Primul proiect desenează un romb în terminal folosind doar spații, asteriscuri și bucle `for`.
+Un program simplu în C++ care desenează în consolă un romb plin, folosind caracterul `*`. Dimensiunea rombului este stabilită de utilizator printr-un număr întreg `n`.
 
-## ◆ Romb în terminal
+## Cum funcționează
 
-[Vezi codul sursă în `Romb.cpp`](./Romb.cpp)
+Programul citește valoarea lui `n`, apoi afișează rombul în două etape:
+
+1. Construiește jumătatea de sus, inclusiv rândul central. Numărul de steluțe crește cu câte două pe fiecare rând.
+2. Construiește jumătatea de jos. Numărul de steluțe scade cu câte două pe fiecare rând.
+
+Spațiile afișate înaintea steluțelor centrează fiecare rând. Pentru `n > 0`, rombul are **`2n - 1` rânduri**, iar rândul din mijloc conține **`2n - 1` steluțe**.
+
+## Exemplu
+
+Pentru `n = 4`:
 
 ```text
-    *
-   ***
-  *****
- *******
-*********
- *******
-  *****
-   ***
-    *
-```
+Introdu n: 4
 
-Cu fiecare rând, funcția `romb()` afișează cu un spațiu mai puțin la stânga și cu două asteriscuri mai mult. La mijloc ajunge la nouă asteriscuri, apoi inversează ritmul până când rămâne unul singur.
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *
+```
 
 ## Compilare și rulare
 
-Ai nevoie de un compilator C++, de exemplu `g++`. Din directorul care conține `Romb.cpp`, rulează comenzile pentru sistemul tău.
+Ai nevoie de un compilator C++, precum `g++`. Deschide terminalul în directorul care conține `Romb.cpp`, apoi rulează:
 
-**Windows · PowerShell cu MinGW-w64**
-
-```powershell
-g++ -std=c++17 Romb.cpp -o romb.exe
-.\romb.exe
-```
-
-**Linux și macOS**
-
-```sh
-g++ -std=c++17 Romb.cpp -o romb
+```bash
+g++ Romb.cpp -o romb
 ./romb
 ```
 
-Programul folosește comanda Windows `color 03` pentru culoarea textului. Pe Linux și macOS poate apărea mesajul `color: not found`, dar rombul se afișează în continuare.
+Pe Windows, poți porni programul compilat cu:
 
-## Autor
+```powershell
+.\romb.exe
+```
 
-[Ionuț Borcea](https://github.com/borceaionut) · Student la Universitatea „Dunărea de Jos” din Galați
+Introdu un număr întreg pozitiv și apasă **Enter**. De exemplu, `1` afișează o singură steluță. Pentru `n <= 0`, programul nu afișează niciun rând al rombului; în forma actuală, nu validează datele introduse.
+
+## Detalii tehnice
+
+- **Limbaj:** C++
+- **Fișier sursă:** `Romb.cpp`
+- **Complexitate de timp:** `O(n²)`, deoarece se afișează un număr de caractere proporțional cu aria rombului.
+- **Memorie suplimentară:** `O(1)`.

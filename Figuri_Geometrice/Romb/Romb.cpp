@@ -1,59 +1,31 @@
 #include <iostream>
 using namespace std;
 
-
-
-void romb() {
-	int i, j;
-	int n = 4;
-
-	system("color 03");
-
-	for (i = 0; i < n; i++) {
-
-
-
-		for (j = n; i < j; j--) {
-			cout << " ";
-		}
-
-		for (j = 0; i >= j; j++) {
-			cout << "*";
-		}
-		for (j = 0; i > j; j++) {
-			cout << "*";
-		}
-		cout << endl;
-	}
-
-	for (i = 0; i < 7; i++) {
-
-
-		for (j = 0; i > j; j++) {
-			cout << " ";
-		}
-
-		for (j = n; i <= j; j--) {
-			cout << "*";
-		}
-		for (j = n; i < j; j--) {
-			cout << "*";
-		}
-		cout << endl;
-	}
-
-
-}
-
-
-
-
-
-
 int main(){
-	romb();
-	return 0;
+    int i = 1, j = 1, n;
+
+    cout <<"Introdu n: ";
+    cin >> n;
+
+    for(i = 0; i < n; i++){
+        for(j = 0; j < n - 1 - i; j++){
+            cout << " ";
+        }
+        for(j = 0; j < 2 * i + 1; j++){
+            cout << "*";
+        }
+        cout << endl;
+    }
+
+    for(i = 1; i < n; i++){
+        for(j = 0; j < i; j++){
+            cout << " ";
+        }
+        for(j = 0; j < n * 2 - 1 - 2 * i; j++){
+            cout << "*";
+        }
+        cout << endl;
+    }
+
+    return 0;
 }
-
-
-
